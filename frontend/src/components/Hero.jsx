@@ -33,7 +33,7 @@ function Hero() {
             </div>
 
             <h1 className="font-['Great_Vibes'] text-7xl leading-tight text-[#70471f] sm:text-8xl md:text-9xl">
-              Gulshoda
+            Sumaya
             </h1>
 
             <p className="mx-auto mt-8 max-w-md text-lg leading-8 text-[#85694b] sm:text-xl sm:leading-9">
@@ -44,7 +44,7 @@ function Hero() {
             <div className="my-7 text-2xl text-[#b99a68]">♡</div>
 
             <p className="text-xl tracking-[0.2em] text-[#9a7446] sm:text-2xl">
-              20 · 12 · 2026
+              26 · 12 · 2026
             </p>
 
             <a

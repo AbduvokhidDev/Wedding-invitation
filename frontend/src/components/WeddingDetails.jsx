@@ -6,8 +6,8 @@ function WeddingDetails() {
     {
       icon: CalendarDays,
       title: "Sana",
-      value: "20-dekabr, 2026",
-      description: "Yakshanba",
+      value: "26-dekabr, 2026",
+      description: "shanba",
     },
     {
       icon: Clock,
@@ -18,8 +18,8 @@ function WeddingDetails() {
     {
       icon: MapPin,
       title: "Manzil",
-      value: "Grand Palace",
-      description: "To‘y saroyi, Toshkent",
+      value: "Navruz Palace",
+      description: "To‘y saroyi, Marhamat",
     },
   ];
 
@@ -90,7 +90,7 @@ function WeddingDetails() {
 
         <div className="mt-12 text-center">
           <a
-            href="https://maps.google.com/?q=Grand+Palace+Tashkent"
+            href="https://maps.app.goo.gl/q9vopGwZ2Xgq1ecc7"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-3 rounded-full bg-[#a87940] px-8 py-4 text-sm font-medium text-white shadow-lg transition hover:-translate-y-1 hover:bg-[#875c2d]"

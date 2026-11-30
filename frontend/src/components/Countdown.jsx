@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-const weddingDate = new Date("2026-12-20T16:00:00").getTime();
+const weddingDate = new Date("2026-12-26T16:00:00").getTime();
 
 function Countdown() {
   const calculateTime = () => {

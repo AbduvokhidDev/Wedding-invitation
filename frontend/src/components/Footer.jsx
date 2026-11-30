@@ -6,7 +6,7 @@ function Footer() {
       </p>
 
       <h2 className="font-['Great_Vibes'] text-6xl sm:text-7xl">
-        Luqmon & Gulshoda
+        Luqmon & Sumaya
       </h2>
 
       <div className="mx-auto my-7 h-px w-24 bg-[#c6ad83]" />

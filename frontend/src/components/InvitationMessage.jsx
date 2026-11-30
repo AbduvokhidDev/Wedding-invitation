@@ -40,7 +40,7 @@ function InvitationMessage() {
         </p>
 
         <p className="mt-5 text-lg tracking-[0.2em] text-[#a78351]">
-          LUQMON & GULSHODA
+          LUQMON & SUMAYA
         </p>
       </motion.div>
     </section>
